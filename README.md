@@ -1,14 +1,14 @@
-# 🍃 Spring Boot 2 Essentials API
+# � Spring Boot 2 Essentials API
 
 [![Java Version](https://img.shields.io/badge/Java-11%2B-orange?style=for-the-badge&logo=java)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge&logo=spring)](https://spring.io/projects/spring-boot)
 [![Maven](https://img.shields.io/badge/Maven-3.x-red?style=for-the-badge&logo=apachemaven)](https://maven.apache.org/)
 
-API RESTful desenvolvida em **Java** com **Spring Boot 2**, criada para consolidar os conceitos essenciais de desenvolvimento backend, seguindo o treinamento *Spring Boot 2 Essentials* do DevDojo.
+API RESTful desenvolvida em **Java** com **Spring Boot 3**, criada para consolidar os conceitos essenciais de desenvolvimento backend, seguindo o treinamento *Spring Boot 2 Essentials* do DevDojo.
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## �️ Tecnologias e Ferramentas
 
 * **Java 11+**
 * **Spring Boot 3.x**
@@ -21,7 +21,7 @@ API RESTful desenvolvida em **Java** com **Spring Boot 2**, criada para consolid
 
 ---
 
-## 📐 Estrutura do Projeto
+## � Estrutura do Projeto
 
 O projeto utiliza a arquitetura em camadas para manter as responsabilidades separadas:
 
@@ -38,7 +38,7 @@ src/main/java/academy/devdojo/springboot2/
 
 ---
 
-## 🚀 Endpoints da API
+## � Endpoints da API
 
 | Método | Endpoint | Descrição |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@ src/main/java/academy/devdojo/springboot2/
 
 ---
 
-## 💻 Como Executar o Projeto Localmente
+## � Como Executar o Projeto Localmente
 
 ### Pré-requisitos
 * **Java 11** ou superior instalado
@@ -70,20 +70,20 @@ src/main/java/academy/devdojo/springboot2/
    ```
 
 3. **Executar a aplicação:**
-    * **Windows (PowerShell / CMD):**
-      ```bash
-      .\mvnw.cmd spring-boot:run
-      ```
-    * **Linux / macOS:**
-      ```bash
-      ./mvnw spring-boot:run
-      ```
+   * **Windows (PowerShell / CMD):**
+     ```bash
+     .\mvnw.cmd spring-boot:run
+     ```
+   * **Linux / macOS:**
+     ```bash
+     ./mvnw spring-boot:run
+     ```
 
 4. A aplicação estará ativa em `http://localhost:8080`.
 
 ---
 
-## 📖 Passo a Passo: Como Usar a API
+## � Passo a Passo: Como Usar a API
 
 Você pode testar a API utilizando um cliente HTTP como **Postman**, **Insomnia** ou diretamente pelo terminal via **cURL**.
 
