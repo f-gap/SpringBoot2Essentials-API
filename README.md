@@ -1,7 +1,7 @@
 # 🍃 Spring Boot 2 Essentials API
 
 [![Java Version](https://img.shields.io/badge/Java-11%2B-orange?style=for-the-badge&logo=java)](https://www.oracle.com/java/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.x-brightgreen?style=for-the-badge&logo=spring)](https://spring.io/projects/spring-boot)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge&logo=spring)](https://spring.io/projects/spring-boot)
 [![Maven](https://img.shields.io/badge/Maven-3.x-red?style=for-the-badge&logo=apachemaven)](https://maven.apache.org/)
 
 API RESTful desenvolvida em **Java** com **Spring Boot 2**, criada para consolidar os conceitos essenciais de desenvolvimento backend, seguindo o treinamento *Spring Boot 2 Essentials* do DevDojo.
@@ -11,7 +11,7 @@ API RESTful desenvolvida em **Java** com **Spring Boot 2**, criada para consolid
 ## 🛠️ Tecnologias e Ferramentas
 
 * **Java 11+**
-* **Spring Boot 2.x**
+* **Spring Boot 3.x**
 * **Spring Web MVC** (Construção da API REST)
 * **Spring Data JPA / Hibernate** (Persistência de Dados)
 * **H2 Database / MySQL** (Banco de dados em memória/relacional)
